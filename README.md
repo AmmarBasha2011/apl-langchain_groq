@@ -1,3 +1,5 @@
+Last updated: 2026-12-07
+
 # مكتبة langchain_groq للغة APL
 
 مكتبة langchain_groq للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `langchain_groq`.
